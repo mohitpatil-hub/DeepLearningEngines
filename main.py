@@ -5,9 +5,9 @@ from sklearn.datasets import fetch_openml
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder, StandardScaler
 
-import logistic_regression
-import two_layer_nn
-import deep_l_layer
+from models import logistic_regression
+from models import two_layer_nn
+from models import deep_l_layer
 
 
 def load_data(data_id=1489):
